@@ -34,6 +34,6 @@ See my public repositories for independently developed projects and learning exp
 
 ## Connect
 
-- **GitHub:** https://github.com/REPLACE_WITH_USERNAME
-- **LinkedIn:** REPLACE_WITH_LINKEDIN_URL
-- **Email:** REPLACE_WITH_PUBLIC_EMAIL
+- **GitHub:** https://github.com/meetgohe
+- **LinkedIn:** https://www.linkedin.com/in/meet-gohel-a20815319/
+- **Email:** meetgohel114@gmail.com
